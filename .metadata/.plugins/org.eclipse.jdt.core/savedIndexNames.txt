@@ -1,0 +1,8 @@
+INDEX VERSION 1.126+D:\Projek Eclips\.metadata\.plugins\org.eclipse.jdt.core
+3431691794.index
+585175278.index
+2013997337.index
+3179046231.index
+3541360540.index
+1589529340.index
+1913020666.index
